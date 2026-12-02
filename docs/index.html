@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Поддержка Vetka. Свяжитесь с нами по вопросам приложения: vetka.app@gmail.com.">
+  <title>Vetka — Поддержка / Support</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fff; --text: #17231d; --muted: #505c55; --accent: #123d2a; --surface: #f0f3f0; --border: #adb9b0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.65 system-ui, sans-serif; }
+    main { max-width: 760px; margin: auto; padding: 48px 24px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+    .brand { color: var(--accent); font-size: 1.75rem; font-weight: 750; letter-spacing: -.05em; }
+    a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+    nav { display: flex; gap: 20px; }
+    nav a { display: inline-block; padding: 10px 0; }
+    section { padding-top: 40px; scroll-margin-top: 24px; }
+    h1, h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.2; letter-spacing: -.035em; margin: 0 0 24px; }
+    h3 { font-size: 1.125rem; margin-top: 28px; }
+    p { margin: 16px 0; }
+    .contact { display: block; padding: 22px 24px; border-radius: 20px; background: var(--surface); font-size: clamp(1.125rem, 4vw, 1.5rem); font-weight: 650; }
+    li { margin: 8px 0; }
+    ul { padding-left: 24px; }
+    .note, footer { color: var(--muted); }
+    section + section { margin-top: 40px; border-top: 1px solid var(--border); }
+    footer { margin-top: 48px; font-size: .9375rem; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #101a15; --text: #f0f5f1; --muted: #a6b5ab; --accent: #a4ccad; --surface: #1b2921; --border: #52665a; } }
+    @media (max-width: 400px) { main { padding: 24px 18px; } header { gap: 16px; } nav { gap: 12px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="brand">Vetka</span>
+      <nav aria-label="Язык / Language"><a href="#ru" lang="ru">Русский</a><a href="#en" lang="en">English</a></nav>
+    </header>
+    <section id="ru" aria-labelledby="ru-title">
+      <h1 id="ru-title">Поддержка Vetka</h1>
+      <p>Не получается подключиться, возник вопрос о настройках или есть предложение? Напишите нам.</p>
+      <a class="contact" href="mailto:vetka.app@gmail.com">vetka.app@gmail.com</a>
+      <h3>Что указать в обращении</h3>
+      <ul>
+        <li>Модель устройства, версию операционной системы и версию Vetka.</li>
+        <li>Что вы хотели сделать и что произошло.</li>
+        <li>Шаги, после которых возникает проблема, и текст ошибки, если он есть.</li>
+      </ul>
+      <p class="note">Не присылайте пароли, VPN-ключи, ссылки на подписки или другие секретные данные. Если прикладываете снимок экрана, скройте их перед отправкой.</p>
+    </section>
+    <section id="en" lang="en" aria-labelledby="en-title">
+      <h2 id="en-title">Vetka support</h2>
+      <p>Having trouble connecting, need help with settings, or have a suggestion? Email us.</p>
+      <a class="contact" href="mailto:vetka.app@gmail.com">vetka.app@gmail.com</a>
+      <h3>What to include</h3>
+      <ul>
+        <li>Your device model, operating system version, and Vetka version.</li>
+        <li>What you expected to happen and what actually happened.</li>
+        <li>Steps to reproduce the issue and the error message, if available.</li>
+      </ul>
+      <p class="note">Do not send passwords, VPN keys, subscription URLs, or other secrets. Hide sensitive information before attaching screenshots.</p>
+    </section>
+    <footer>Vetka · Поддержка / Support</footer>
+  </main>
+</body>
+</html>
